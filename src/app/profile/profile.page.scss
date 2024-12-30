@@ -1,0 +1,46 @@
+ion-content {
+  --background: #fff;
+}
+
+.profile-header {
+  text-align: center;
+  background: linear-gradient(to bottom, #6a00f4, #a100f4);
+  color: #fff;
+  padding: 2rem 1rem;
+  border-bottom-left-radius:60% ;
+  border-bottom-right-radius:60% ;
+}
+
+.profile-header ion-avatar,
+.profile-header .default-icon {
+  margin: 0 auto 1rem;
+  width: 100px;
+  height: 100px;
+  color:white !important;
+
+}
+
+.profile-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+ion-list {
+  margin-top: 1rem;
+}
+
+ion-item {
+  --padding-start: 10px;
+  --padding-end: 10px;
+}
+
+ion-button {
+  margin: 2rem 1rem 0;
+  --border-radius: 20px;
+  width: 50%  !important;
+  margin: 5% 25% !important;
+ // background: linear-gradient(to right, #6a00f4, #a100f4);
+}
+ion-input{
+  font-weight: bold;
+}

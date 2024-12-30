@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Phone Tracker</string>
+    <string name="title_activity_main">Phone Tracker</string>
+    <string name="package_name">co.kannadajanashree.in</string>
+    <string name="custom_url_scheme">co.kannadajanashree.in</string>
+    
+    <string name="asset_statements">
+            [{
+                \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+                \"target\": {
+                \"namespace\": \"web\",
+                \"site\": \"https://kannadjanshree.com\"
+                }
+            }]
+    </string>
+
+</resources>

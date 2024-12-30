@@ -1,0 +1,152 @@
+// ion-content {
+//  // --padding-start: 16px;
+//  // --padding-end: 16px;
+// }
+
+ion-item {
+  background-color: #9cd9fb;
+  border: 1px solid #ddd;
+  color: black;
+  border-radius: 8px;
+  margin-bottom: 16px;
+ // max-height: 250px;
+  // padding: 16px;
+}
+.location-icon {
+  font-size: 40px;
+  color: #f37920;
+}
+.edit-icon{
+  font-size: 20px;
+  color: #c40ef6;
+}
+.delete-icon{
+  font-size: 20px;
+  color: #7c0909;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+  text-align: center;
+}
+
+ion-grid {
+  background-color: rgb(211, 248, 252);
+  border-radius: 12px;
+  padding-top:0px ;
+  // padding: 10px;
+}
+
+ion-button {
+  margin: 0;
+}
+
+ion-card {
+  margin-top: 15px;
+}
+
+ion-card-title {
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+ion-card-content {
+  display: flex;
+  flex-direction: column;
+}
+.incident-code{
+  font-weight: 900;
+    border: solid black 1px;
+    margin: 0px 15%;
+    padding: 0px;
+    width: 70%;
+    div{
+      width: 100%;
+      text-align: center;
+    }
+    text-align: center;
+    align-items: center;
+
+    
+}
+.left{
+  display: flex;
+  text-align: start;
+  p{
+    font-size: smaller
+  }
+}
+.right{
+  display: flex;
+  flex-direction: row-reverse;
+  font-weight: 500;
+  p{
+    font-size: smaller
+  }
+}
+
+ion-datetime {
+  --background: rgb(245, 235, 247);
+  --background-rgb: 245, 235, 247;
+  --wheel-highlight-background: rgb(218, 216, 255);
+  --wheel-highlight-border-radius: 48px;
+  --wheel-fade-background-rgb: 245, 235, 247;
+}
+
+ion-datetime::part(wheel-item) {
+  color: rgb(255, 66, 97);
+}
+
+ion-datetime::part(wheel-item active) {
+  color: rgb(128, 30, 171);
+}
+ion-picker-internal{
+  display: -ms-flexbox;
+  display: flex;
+  position: relative;
+  justify-content: flex-start !important;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-pack: center;
+  height: 200px;
+  direction: ltr;
+  z-index: 0;
+}
+
+
+
+
+/* The overlay covers the entire screen */
+.image-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Make sure it appears on top */
+}
+
+/* The image box */
+.image-box {
+  max-width: 90%; /* Limit image size */
+  max-height: 90%;
+}
+
+.image-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Ensure the image scales well */
+  border-radius: 10px;
+}
+

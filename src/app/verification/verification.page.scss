@@ -1,0 +1,67 @@
+ion-card {
+    margin: 16px;
+  }
+  
+  ion-card-title {
+    font-size: 1.2em;
+    color: #333;
+  }
+  
+  .verification-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .verification-table td {
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .verification-table td:first-child {
+    font-weight: bold;
+  }
+  
+  ion-item {
+    margin-top: 16px;
+  }
+  
+  ion-button {
+    margin-top: 16px;
+  }
+  
+  ion-label {
+    margin-top: 16px;
+    font-size: 0.9em;
+  }
+  
+  ion-input {
+    margin-top: 8px;
+  }
+  
+
+  .custom-input-item {
+    /* Add a border for better visibility */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+  
+    /* Highlight on focus */
+    ion-input:focus {
+      outline: none;
+    }
+  
+    &:focus-within {
+      border-color: #3880ff; /* Highlight color for focus */
+      box-shadow: 0 0 5px rgba(56, 128, 255, 0.5);
+    }
+  
+    /* Add hover effect */
+    &:hover {
+      border-color: #666;
+    }
+  }
+  
+  .custom-input-item ion-input {
+    color: #000; /* Ensure text color is visible */
+  }
+  

@@ -1,0 +1,39 @@
+
+
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Confirmation</ion-title>
+      <ion-buttons slot="end">
+        <ion-button (click)="dismiss()">
+          <ion-icon slot="icon-only" name="close"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content class="ion-padding">
+    <h2>{{ message }}</h2>
+  
+    <ion-item>
+      <ion-label position="floating">Select Reason</ion-label>
+      <ion-select [(ngModel)]="dropdownSelection" required>
+        <ion-select-option value="Completed">Completed</ion-select-option>
+        <ion-select-option value="Time Out">Time Out</ion-select-option>
+        <ion-select-option value="Time Shortage">Time Shortage</ion-select-option>
+      </ion-select>
+    </ion-item>
+  
+    <ion-item>
+      <ion-label position="floating">Remarks</ion-label>
+      <ion-input [(ngModel)]="input2" required></ion-input>
+    </ion-item>
+  
+  
+  <ion-row>
+    <ion-button expand="full" (click)="confirm()">Confirm</ion-button>
+    <ion-button expand="full" color="medium" (click)="dismiss()">Cancel</ion-button>
+  
+  </ion-row>
+  
+  </ion-content>
+

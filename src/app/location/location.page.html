@@ -1,0 +1,95 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/dashboard" style="color: white;"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Manage Locations</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="container">
+    <!-- Buttons to toggle between form and list -->
+    <ion-segment value="add">
+      <ion-segment-button value="add" (click)="showForm = true">
+        <ion-label>Add Location</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="list" (click)="showForm = false">
+        <ion-label>Location List</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+
+    <!-- Add Location Form -->
+    <form [formGroup]="locationForm"  *ngIf="showForm" (ngSubmit)="addLocation()">
+
+
+      <ion-row style="width: 100%; display:flex; flex-direction: row-reverse;">
+        <ion-button   (click)="getLattAndLong()"  style="float: right;">Get Location</ion-button>
+      </ion-row>
+
+      <ion-item>
+        <ion-label position="floating">Location Name</ion-label>
+        <ion-input formControlName="locationName" name="name" required></ion-input>
+      </ion-item>
+
+          <ion-item >
+            <ion-label position="floating">Latitude</ion-label>
+            <ion-input type="text" formControlName="latitude" name="latitude" required></ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-label position="floating">Longitude</ion-label>
+            <ion-input type="text" formControlName="longitude" name="longitude" required></ion-input  >
+          </ion-item>
+          <ion-item>
+            <ion-button size="small"  shape="round" class="btn animate__animated " color="primary"
+            style=" width:80%; margin: 3%;height:35px; " 
+            (click)="showImgOption()" *ngIf="!disablebutton && imageUrl==''">
+            upload Location Photo
+          </ion-button>
+            <ion-icon name="close-circle" style="width: 25%;margin-left: 25%;color: red;" 
+            *ngIf="disablebutton && imageUrl!=''"  (click)="cancelImage()"></ion-icon>
+            <img *ngIf="imageUrl!==''" [src]="imageUrl" alt="" style="width: 100px; height: 150px;">
+          </ion-item>
+     
+        
+      <ion-button  type="submit" class="add-button" [disabled]="imageUrl ==''">Save Location</ion-button>
+      <ion-button   class="cancel" (click)="clearForm()" style="float:right;margin-top: 5px;">Clear</ion-button>
+
+    </form>
+
+    <!-- List of Locations -->
+    <div *ngIf="!showForm">
+      <ion-list>
+        <ion-item *ngIf="!locationsList" style="color: red;">
+              No Location Found
+        </ion-item>
+        <ion-item *ngFor="let locations of locationsList">
+        
+            <ion-row style="width: 100%;">
+              <ion-col  size="3">
+                  <img [src]="locations.barcodeUrl" [alt]="locations.locationName " style="margin:5px 10px;">
+              </ion-col>
+              <ion-col size="6">  <ion-label>
+                <h2>{{ locations.locationName }}</h2>
+                <p>Lat: {{ locations.latitude }}, <br>
+                   Lng: {{ locations.longitude }}
+                  </p>
+                
+              </ion-label>
+            </ion-col>
+              <ion-col size="3" class="edit_buttons">
+
+              
+                  <ion-button (click)="editLocation(locations)">Edit</ion-button>  <br>
+                  <!-- <ion-button (click)="deleteLocation(locations)">Delete</ion-button> -->
+                
+              </ion-col>
+
+            </ion-row>
+           
+        </ion-item>
+      </ion-list>
+    </div>
+  </div>
+</ion-content>

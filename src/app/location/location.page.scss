@@ -1,0 +1,33 @@
+.container {
+  padding: 16px;
+}
+
+ion-segment {
+  margin-bottom: 20px;
+}
+
+.add-button {
+  margin-top: 20px;
+}
+
+ion-item {
+  --background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+ion-item h2 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+ion-item p {
+  font-size: 14px;
+  color: #666;
+}
+
+.edit_buttons{
+  ion-button{
+    float: right !important;
+  }
+}

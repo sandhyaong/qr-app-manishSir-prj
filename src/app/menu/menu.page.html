@@ -1,0 +1,82 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      <div class="title-inner d-flex">
+        <ion-icon class="zmdi zmdi-close animate__animated animate__zoomIn" name="close-outline"
+          (click)="dismiss()"></ion-icon>
+
+        <span class="end animate__animated animate__zoomIn" *ngIf="appInfo">
+          Version: {{appInfo?.version}}
+        </span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="bg_color" fullscreen>
+  <div class="profile-info-menu ion-text-center" (click)="navigateTo('profile')">
+    <div class="img_box center_img animate__animated animate__zoomIn">
+      <!-- <ion-icon name="close-outline"></ion-icon>  -->
+      <img [src]="profilephoto? profilephoto : 'assets/images/profile.png'" class="crop_img" />
+    </div>
+
+    <div class="text_box animate__animated animate__fadeInUp">
+      <h2 class="">Hi {{UserName? UserName: 'Mate'}},</h2>
+      <p>{{phoneNumber}}</p>
+    </div>
+    <!-- <div class="qr_code animate__animated animate__zoomIn">
+      <qrcode [qrdata]="authInfo?.mobile" [errorCorrectionLevel]="'M'" [width]="200"></qrcode>
+    </div> -->
+  </div>
+
+  <ion-list lines="none">
+
+    <!-- <ion-item class="animate__animated animate__fadeInUp" >
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Choose Language</h2>
+      </div>
+    </ion-item> -->
+
+    <ion-item class="animate__animated animate__fadeInUp" (click)="navigateTo('profile')">
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">My Profile</h2>
+      </div>
+    </ion-item>
+
+    <!-- <ion-item class="animate__animated animate__fadeInUp" (click)="navigateTo('change-pwd')">
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Change Password</h2>
+      </div>
+    </ion-item>  -->
+
+    <ion-item class="animate__animated animate__fadeInUp" (click)="navigateTo('location')" *ngIf="roleId == 0">
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Locations</h2>
+      </div>
+    </ion-item>
+
+    <!-- <ion-item class="animate__animated animate__fadeInUp" >
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Contact Us</h2>
+      </div>
+    </ion-item>
+    <ion-item class="animate__animated animate__fadeInUp" >
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Privacy Policy</h2>
+      </div>
+    </ion-item>
+    -->
+    <ion-item class="animate__animated animate__fadeInUp" (click)="logout()">
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Logout</h2>
+      </div>
+    </ion-item>
+    <!-- <ion-item class="animate__animated animate__fadeInUp" (click)="subscribe11()">
+      <div class="item_inner">
+        <h2 style="color: black;font-weight: bolder;">Topic</h2>
+        <p class="menu-heading-description">Subscribe to topic</p>
+      </div>
+    </ion-item> -->
+
+  </ion-list>
+</ion-content>

@@ -1,0 +1,123 @@
+<ion-content>
+ 
+  <div class="modal-container" *ngIf="!ViewForm">
+    <div class="button-row">
+      <div [class]="isTrackerOn == 'Started' ?'button green':'button disable-green'" 
+           (click)="isTrackerOn == 'Started'? onButtonClick('Scan'):null" >
+        <ion-icon name="scan-outline"></ion-icon>
+        <span>Scan</span>
+      </div>
+      <div [class]="isTrackerOn == 'Started' ?'button yellow':'button disable-yellow'" 
+        (click)="isTrackerOn == 'Started'? onButtonClick('Map'):null" >
+        <span>Map View</span>
+        <!-- <ion-content>
+          <div class="modal-container">
+            <div class="button-row">
+              <div class="button green" >
+                <ion-icon name="scan-outline"></ion-icon>
+                <span>Scan</span>
+              </div>
+              <div class="button yellow" >
+                <span>Multimedia</span>
+              </div>
+            </div>
+            <div class="button-row">
+              <div class="button red" (click)="onButtonClick('Incident')">
+                <span>Incident</span>
+              </div>
+              <div class="button blue" (click)="onButtonClick('Test')">
+                <span>Test</span>
+              </div>
+            </div>
+            <div class="center-button" (click)="onButtonClick('Start')">
+              <span>Start</span>
+            </div>
+          </div>
+        </ion-content> -->
+        
+      </div>
+    </div>
+    <div class="button-row">
+      <div class="button red" (click)="onButtonClick('Incident')">
+        <span>Incident</span>
+      </div>
+      <div class="button blue"(click)="onButtonClick('Alert')">
+        <span>Alert</span>
+      </div>
+    </div>
+    <div class="center-button" (click)="onButtonClick(tracking)">
+      <span>{{tracking}}</span>
+    </div>
+  </div>
+</ion-content>
+
+<div class="log_form"  *ngIf="ViewForm">
+  <ion-row>
+    <h2>Start New log</h2>
+    <span>
+      Get &nbsp;
+      <ion-icon class="location-icon" name="location" style="color: #f44336;"></ion-icon>
+    </span>
+   </ion-row>
+  
+  <form [formGroup]="NewLogForm">
+    <ng-container >
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >Log Name :</ion-label>
+            <div class="input_box">
+              <ion-input type="text" formControlName="LogName" placeholder="Enter LogName" ></ion-input>
+            </div>
+          </div>
+        </ion-item>
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >Total Poll: </ion-label>
+            <div class="input_box">
+              <ion-input type="number" formControlName="TotalPoll" placeholder="Enter Total Poll" ></ion-input>
+            </div>
+          </div>
+        </ion-item>
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >Visited Poll :</ion-label>
+            <div class="input_box">
+              <ion-input type="number" formControlName="VisitedPoll" placeholder="Enter Visited Poll" ></ion-input>
+            </div>
+          </div>
+        </ion-item>
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >LocationName :</ion-label>
+            <div class="input_box">
+              <ion-input type="text" formControlName="locationName" placeholder="Enter Location Name" ></ion-input>
+            </div>
+          </div>
+        </ion-item>
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >Remarks:</ion-label>
+            <div class="input_box">
+              <ion-input type="text" formControlName="Remarks" placeholder="Enter Remarks" ></ion-input>
+            </div>
+          </div>
+        </ion-item>
+        <ion-item  >
+          <div class="item_inner">
+            <ion-label >Upload photo:</ion-label>
+            <ion-button (click)="capturePhoto()"> 
+              <ion-icon  name="camera" style="color: #f44336;"></ion-icon>
+            </ion-button>
+          </div>
+        </ion-item>
+       
+      <ion-button mode="md" size="large" shape="round"  (click)="startlog()">
+        Start 
+      </ion-button>
+   
+    </ng-container> 
+  
+  </form>
+</div>
+
+

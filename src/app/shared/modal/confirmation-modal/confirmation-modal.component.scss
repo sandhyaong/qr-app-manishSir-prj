@@ -1,0 +1,45 @@
+:host {
+  ion-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  ion-row {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 20px;
+    ion-button{
+ 
+      margin-left: 20%;
+      button{
+        border-radius: 15% !important;
+
+      }
+    }
+  }
+}
+
+:host {
+  ion-modal {
+    --width: 90%;
+    --height: 70%;
+    --border-radius: 12px;
+    --box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    --background: white;
+  }
+
+  ion-header {
+    --background: var(--ion-color-primary);
+    color: white;
+  }
+
+  h2 {
+    text-align: center;
+    margin: 20px 0;
+  }
+}

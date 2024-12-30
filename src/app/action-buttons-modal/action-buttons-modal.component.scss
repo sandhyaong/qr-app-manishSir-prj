@@ -1,0 +1,131 @@
+.modal-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px;
+  background-color: white;
+
+  .button-row {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin: 10px 0;
+
+    .button {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 45%;
+      height: 100px;
+      border-radius: 10px;
+      color: white;
+      font-size: 1.2em;
+      text-align: center;
+
+      ion-icon {
+        font-size: 2em;
+        margin-bottom: 10px;
+      }
+
+      &.green {
+        background-color: #4caf50;
+      }
+      &.disable-green {
+        background-color: #5aa85a;
+        backdrop-filter: blur(50px);
+        filter: blur(5px);
+        color: black;
+      }
+
+      &.yellow {
+        background-color: #ffeb3b;
+        color: black;
+      }
+
+      &.disable-yellow {
+        background-color: #f1e04a;
+        backdrop-filter: blur(50px);
+        filter: blur(5px);
+        color: black;
+      }
+
+      &.red {
+        background-color: #f44336;
+      }
+
+      &.blue {
+        background-color: #2196f3;
+      }
+    }
+  }
+
+  .center-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #000;
+    color: #fff;
+    font-size: 1.1em;
+    position: absolute;
+    bottom: 166px;
+    border: white solid 10px;
+  }
+}
+
+
+.item_inner{
+  display: flex;
+  align-items: center;
+  ion-label{
+    font-weight: bolder;
+    color: black;
+  }
+  ion-input{
+    border: solid black 2px !important;
+    border-radius: 8px;
+    color: black;
+    font-weight: bolder;
+
+  }
+  
+}
+
+.log_form{
+
+  padding: 5% ;
+  ion-button{
+    float: right;
+    margin-top: 5px;
+    margin-right: 5px;
+  }
+  ion-row{
+    width: 100%;
+    display:flex;
+    align-items: center;
+    h2{
+      width: 70%;
+      font-weight: bolder;
+    }
+    span{
+      width:30%;
+      color: #08620b;
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 5px;
+      background-color: #f3a8a8;
+      font-size: 20px;
+      ion-icon{
+        font-size: 40px;
+      }
+     
+    }
+  }
+
+}

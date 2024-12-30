@@ -1,0 +1,84 @@
+<!-- <ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start" (click)="goBack()">
+       <ion-back-button text="" icon="arrow-back-outline"></ion-back-button> 
+      <ion-icon name="arrow-back-outline" (click)="goBack()" style="font-size: 35px;color: white;"></ion-icon>
+    </ion-buttons>
+    <ion-title>Login</ion-title>
+  </ion-toolbar>
+</ion-header> -->
+
+
+<ion-content  class="bg_color" fullscreen>
+
+ <!-- refresher content-->
+ <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+  <ion-refresher-content pullingIcon="chevron-down-circle-outline"refreshingSpinner="circles"refreshingText="Refreshing...">
+  </ion-refresher-content>
+</ion-refresher>
+<!-- refresher content-->
+  <div class="banner"><br><br>
+    <div class="logo animate__animated animate__fadeInUp">
+      <img src="../../assets/icon/logo_pt.png"alt="navanadu logo" style="width: 200px;">
+    </div>
+    <div class="banner_text" *ngIf="showMobile">
+      <div class="text">
+        <h2 class="animate__animated animate__fadeInUp">
+         <span style="font-size: 40px;font-weight: bolder;">Login</span><br>
+            Please Sign In To continue
+        </h2>
+        <h1 class="animate__animated animate__fadeInUp">
+          {{showMobile ? !socialResponse ? 'Sign In Now': '' : showOtp ? 'Verification': ''}}
+        </h1>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="form" [ngClass]="{'password-section': !showMobile}">
+    <form [formGroup]="loginForm">
+      <ng-container >
+        <ion-list lines="none">
+          <ion-item lines="none" class="animate__animated animate__fadeInUp">
+            <div class="item_inner">
+              <ion-label style="color: black; font-weight: bolder;">Email ID</ion-label>
+              <div class="input_box">
+                <ion-input type="email" formControlName="Email" placeholder="Enter Email" style="color: black; font-weight: bolder;"></ion-input>
+              </div>
+            </div>
+          </ion-item>
+          <ion-item lines="none" class="animate__animated animate__fadeInUp">
+            <div class="item_inner">
+              <ion-label style="color: black; font-weight: bolder;">Password</ion-label>
+              <div class="input_box">
+                <ion-input [type]="viewPassword?'text':'password'" formControlName="password" placeholder="Enter Password" style="color: black; font-weight: bolder;"></ion-input>
+                <ion-icon style="    background-color: whitesmoke;
+                float: right;
+                margin-top: -40px;
+                margin-right: 0px;
+                color: black;
+                font-size: 39px;
+                position: relative;
+                z-index: 100;" [name]="passwordIcon" (click)="viewPassword?viewPassword=false:viewPassword=true"></ion-icon>
+
+              </div>
+            </div>
+          </ion-item>
+        </ion-list>
+        <!-- <div class="forgot" (click)="forgot()" *ngIf="!socialResponse" style="margin-bottom: 20px;">
+          Forgot Password?
+        </div> -->
+        <ion-button mode="md" size="large" shape="round" style="width: 40%;float: right;"
+          (click)="login()">
+          Login </ion-button>
+          <br><br>
+     
+       
+      </ng-container> 
+
+    </form>
+
+  </div>
+</ion-content>
+
+

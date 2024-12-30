@@ -1,0 +1,13 @@
+7-7394000035328   
+
+appname  :kannadjanshree
+BuildName  :kannadjanshree_key
+BuildPassword  :kannadjanshree@123
+appNameIn PlayStore  : co.kannadajanashree.in
+
+Demo Credentials
+userName: 7338546214
+password: 1234
+
+PrivacyPage  : https://web.kannadjanshree.com/privacy.html  
+

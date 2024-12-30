@@ -1,0 +1,71 @@
+ion-button{
+  position: relative;
+  padding: 3px;
+  width: 80%;
+  top: 10%;
+  left: 10%;
+  border: 2px solid blanchedalmond; 
+  background-color: olivedrab;
+  color: white;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 900;
+}
+ion-icon{
+  position: fixed;
+  //left: 70px;
+margin-left: 230px;
+font-size: auto;
+}
+
+
+h1{
+  font-size: 14px;
+  position: relative;
+  top: 2px;
+  color: black;
+  left: 10px;
+  -webkit-box-reflect: below 1px linear-grident;
+  animation: animate 3s linear infinite;
+}
+@keyframes animate {
+  0%,18%,20%,50.1%,60%,65.1%,80%,90.1%,92%
+  {
+      color: black;
+      text-shadow: none;
+  }
+  18.1%,20.1%,30%,50%,60.1%,65%,80.1%,90%,92.1%,100%
+  {
+      color: gray;
+      text-shadow: 0 0 1px gray;
+  }
+}
+ion-content::part(scroll) {
+  padding-left: var(--ion-safe-area-left, 0);
+}
+.districtlist
+{
+  position: absolute;
+  top: 13%;
+}
+ion-card{
+  padding: 10px;
+  background: olivedrab;
+  color: white;
+  font-weight: bolder;
+}
+ion-img {
+  position: absolute;
+  width: 40px;
+  left: 30px;
+  top: 15px;
+  border-radius: 30px;
+}
+ion-card-content{
+  position: relative;
+  left: 90px;
+  height:fit-content;
+  font-size: 18px;
+ 
+  font-weight: 500;
+}

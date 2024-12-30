@@ -1,0 +1,62 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    <ion-title> Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <form [formGroup]="profileForm" (ngSubmit)="onSubmit()">
+    <div class="profile-header">
+      <ion-avatar *ngIf="profilePicture; else defaultIcon">
+        <img [src]="profilePicture" alt="Profile Picture">
+      </ion-avatar>
+      <ng-template #defaultIcon>
+        <ion-icon name="person-circle-outline" class="default-icon"></ion-icon>
+      </ng-template>
+      <h2>{{ profileForm.get('name')?.value }}</h2>
+    </div>
+
+    <ion-list>
+      <ion-item>
+        <ion-icon name="person-outline" slot="start"></ion-icon>
+        <ion-input formControlName="name" placeholder="Name" readonly="true"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="location-outline" slot="start"></ion-icon>
+        <ion-input formControlName="plant_name" placeholder="Plant site" readonly="true"></ion-input>
+      </ion-item>
+      
+
+      <ion-item>
+        <ion-icon name="call-outline" slot="start"></ion-icon>
+        <ion-input formControlName="phone" placeholder="Phone Number" readonly="true"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="shield-outline" slot="start"> </ion-icon>
+        <ion-input formControlName="guard_id" placeholder="Guard Id" readonly="true"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="mail-outline" slot="start"></ion-icon>
+        <ion-input formControlName="email" placeholder="Email" readonly="true"></ion-input>
+      </ion-item>
+
+      <!-- <ion-item>
+        <ion-icon name="key-outline" slot="start"></ion-icon>
+        <ion-input formControlName="password" placeholder="Password" [type]="passwordFieldType"></ion-input>
+       
+        <ion-icon name="eye-off-outline" *ngIf="passwordFieldType === 'text'" slot="end" (click)="togglePasswordVisibility()"></ion-icon>
+        <ion-icon name="eye-outline" *ngIf="passwordFieldType === 'password'" slot="end" (click)="togglePasswordVisibility()"></ion-icon>
+
+      </ion-item> -->
+    </ion-list>
+    <!-- <ion-button mode="md" size="large" shape="round" class="btn animate__animated animate__fadeInUp" type="submit" color="primary" 
+    (click)="updateProfile()">Close</ion-button> -->
+    <br><br><br> <br><br><br>
+  </form>
+</ion-content>

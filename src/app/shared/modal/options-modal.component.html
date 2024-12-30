@@ -1,0 +1,25 @@
+<ion-header>
+    <ion-toolbar>
+      <ion-title>Options and Remark</ion-title>
+      <ion-buttons slot="end">
+        <ion-button (click)="closeModal()">Close</ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content>
+    <ion-item>
+      <ion-label>Options</ion-label>
+      <ion-select [(ngModel)]="selectedOption">
+        <ion-select-option value="option1">Option 1</ion-select-option>
+        <ion-select-option value="option2">Option 2</ion-select-option>
+        <ion-select-option value="option3">Option 3</ion-select-option>
+      </ion-select>
+    </ion-item>
+    <ion-item>
+      <ion-label>Remark</ion-label>
+      <ion-textarea [(ngModel)]="remark"></ion-textarea>
+    </ion-item>
+    <ion-button expand="full" (click)="closeModal()">Save</ion-button>
+  </ion-content>
+  

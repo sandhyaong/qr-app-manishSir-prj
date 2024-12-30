@@ -1,0 +1,76 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start" (click)="goBack()">
+      <!-- <ion-back-button text="" icon="arrow-back-outline"></ion-back-button> -->
+      <ion-icon name="arrow-back-outline" (click)="goBack()" style="font-size: 35px;color: white;"></ion-icon>
+    </ion-buttons>
+    <h1 class="animate__animated animate__fadeInUp" style="color: white;">
+      Forgot Password
+    </h1>
+  </ion-toolbar>
+
+ 
+    
+ 
+</ion-header>
+
+<ion-content class="bg_color" fullscreen>
+
+ <!-- refresher content-->
+ <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+  <ion-refresher-content pullingIcon="chevron-down-circle-outline"refreshingSpinner="circles"refreshingText="Refreshing...">
+  </ion-refresher-content>
+</ion-refresher>
+<!-- refresher content-->
+
+
+  <div class="form" [ngClass]="{'password-section': !showMobile}">
+    <ng-container *ngIf="showMobile">
+      <form>
+        <ion-list lines="none">
+          <ion-item lines="none" class="animate__animated animate__fadeInUp">
+            <div class="item_inner">
+              <ion-label>Enter Mobile Number</ion-label>
+              <div class="input_box">
+                <ion-input type="tel" name="mobile" class="ion-text-left" [(ngModel)]="mobile"
+                  placeholder="Mobile Number"></ion-input>
+              </div>
+            </div>
+          </ion-item>
+        </ion-list>
+      </form>
+      <ion-button *ngIf="!showOtp" mode="md" size="large" shape="round" class="btn animate__animated animate__fadeInUp"
+        (click)="submit()">Submit</ion-button>
+    </ng-container>
+
+    <ion-list lines="none" *ngIf="showOtp">
+      <ion-item lines="none" class="">
+        <div class="item_inner">
+          <ion-label class="ion-text-center">Enter 4 digit verification code</ion-label>
+          <div class="input_box d-flex">
+            <ion-input #Field1 (keyup)="gotoNextField($event,Field2)" [(ngModel)]="otp.otp1"
+              class="ion-text-center animate__animated animate__zoomIn" type="tel" maxlength="1"
+              Placeholder="_" style="color: black;"></ion-input>
+            <ion-input #Field2 (keyup)="gotoNextField($event,Field3, Field1)" [(ngModel)]="otp.otp2"
+              class="ion-text-center animate__animated animate__zoomIn" type="tel" maxlength="1"
+              placeholder="_"  style="color: black;" ></ion-input>
+            <ion-input #Field3 (keyup)="gotoNextField($event,Field4, Field2)" [(ngModel)]="otp.otp3"
+              class="ion-text-center animate__animated animate__zoomIn" type="tel" maxlength="1"
+              placeholder="_"  style="color: black;"></ion-input>
+            <ion-input #Field4 (keyup)="gotoNextField($event,undefined, Field3)" [(ngModel)]="otp.otp4"
+              class="ion-text-center animate__animated animate__zoomIn" type="tel" maxlength="1"
+              placeholder="_"  style="color: black;"></ion-input>
+          </div>
+        </div>
+      </ion-item>
+    </ion-list>
+  </div>
+
+
+  <ion-footer class="ion-no-border" *ngIf="showOtp">
+    <ion-button mode="md" size="large" shape="round" class="btn animate__animated animate__fadeInUp"
+      (click)="verifyOtp()" *ngIf="showOtp">
+      Confirm
+    </ion-button>
+  </ion-footer>
+</ion-content>

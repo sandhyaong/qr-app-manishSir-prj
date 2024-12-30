@@ -1,0 +1,60 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Verification</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Entry point pole</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <table class="verification-table">
+        <tr>
+          <td><strong>Location Name</strong></td>
+          <td>{{location_name}}</td>
+        </tr>
+        <tr>
+          <td><strong>Guard Name</strong></td>
+          <td>{{userName}}</td>
+        </tr>
+        <tr>
+          <td><strong>Time In</strong></td>
+          <td>{{inTime | date : 'yyyy-MM-dd hh:mm:ss a' :'Asia/Kolkata'}}</td>
+        </tr>
+        <tr>
+          <td><strong>Map View</strong></td>
+          <td><a (click)="viewMap()">View</a></td>
+        </tr>
+      </table>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-content>
+      <ion-item lines="none">
+        <ion-label position="stacked">Take a photo of something you want to identify</ion-label><br>
+        <ion-button size="small" shape="round" color="primary" (click)="showImgOption()"
+          *ngIf="!disablebutton && imageUrl==''">
+          Add Photo
+        </ion-button>
+        <ion-icon name="close-circle" style="width: 25%;margin-left: 25%;color: red;"
+          *ngIf="disablebutton && imageUrl!=''" (click)="cancelImage()"></ion-icon>
+        <img *ngIf="imageUrl!==''" [src]="imageUrl" alt="" style="width: 100px; height: 150px;">
+
+      </ion-item>
+      <ion-item class="custom-input-item" lines="none">
+        <ion-label position="stacked"><strong>Note: </strong></ion-label>
+        <ion-input [(ngModel)]="remark" type="text" required></ion-input>
+      </ion-item>
+      <ion-button mode="md" size="medium" shape="round" style="margin: 3%; " (click)="updatePoleVisit()"
+        [disabled]="!imageUrl || imageUrl.length === 0"> Update</ion-button>
+      <br>
+      <br><br><br>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

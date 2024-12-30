@@ -1,0 +1,39 @@
+.notification-trending-news{
+display: grid;
+align-items: centre;
+ion-card{
+  width: 100%;
+  margin: 5px;
+}
+}
+.notification-trending-news-img{
+  height: -webkit-fill-available;
+  border-radius: 10% !important;
+}
+
+.notification-trending-news-title{
+padding:0px;
+p{
+  margin:5px
+}
+
+}
+.p1-title{
+  display: grid;
+  align-items: center;
+  height: 60%;
+  font-weight: bolder;
+  color: black;
+  }
+  .p1-time{
+    height: 20%;
+  
+  }
+  .slno{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    font-weight: bolder;
+    font-size: large;
+    
+  }

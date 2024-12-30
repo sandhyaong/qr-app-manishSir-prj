@@ -1,0 +1,61 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-icon name="arrow-back-outline" (click)="goBack()" style="font-size: 30px; color:white;"></ion-icon>
+    <ion-title style="margin-left: 15px;margin-right: 20px;  color:white;font-weight: bolder;">
+     Change Password
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content class="bg_color" fullscreen>
+
+ <!-- refresher content-->
+ <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+  <ion-refresher-content pullingIcon="chevron-down-circle-outline"refreshingSpinner="circles"refreshingText="Refreshing...">
+  </ion-refresher-content>
+</ion-refresher>
+<!-- refresher content-->
+
+  <div class="form">
+    <form [formGroup]="pwdForm">
+      <ion-list lines="none">
+        <ion-item lines="none" class="animate__animated animate__fadeInUp">
+          <div class="item_inner">
+            <ion-label>Enter Old Password</ion-label>
+            <div class="input_box">
+              <ion-input type="text" class="ion-text-center" formControlName="old_password"  placeholder="Old Password"
+              style="font-size: 1.5rem !important;"></ion-input>
+              <!-- <ion-input type="text" class="ion-text-center" formControlName="old_password" 
+                (keydown)="lengthCheck($event)" placeholder="Old Password"></ion-input> -->
+            </div>
+          </div>
+        </ion-item>
+
+        <ion-item lines="none" class="animate__animated animate__fadeInUp">
+          <div class="item_inner">
+            <ion-label>Enter New Password</ion-label>
+            <div class="input_box">
+              <ion-input type="password" class="ion-text-center" formControlName="new_password"  placeholder="New Password" 
+              style="font-size: 1.5rem !important;"></ion-input>
+              <!-- <ion-input type="text" class="ion-text-center" formControlName="new_password" 
+                placeholder="New Password" (keypress)="lengthCheck($event)"></ion-input> -->
+            </div>
+          </div>
+        </ion-item>
+
+        <ion-item lines="none" class="animate__animated animate__fadeInUp">
+          <div class="item_inner">
+            <ion-label>Confirm Password</ion-label>
+            <div class="input_box">
+              <ion-input type="text" class="ion-text-center" formControlName="confirm_password" placeholder="Confirm Password" 
+              style="font-size: 1.5rem !important;"></ion-input>
+              <!-- <ion-input type="text" class="ion-text-center" formControlName="confirm_password" maxlength="4"
+                placeholder="Confirm Password" (keypress)="lengthCheck($event)"></ion-input> -->
+            </div>
+          </div>
+        </ion-item>
+      </ion-list>
+    </form>
+    <ion-button mode="md" size="large" shape="round" class="btn animate__animated animate__fadeInUp"
+      (click)="changePwd()">Submit</ion-button>
+  </div>
+</ion-content>

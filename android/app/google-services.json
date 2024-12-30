@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "398776413385",
+    "project_id": "kannadjanshree-afc9a",
+    "storage_bucket": "kannadjanshree-afc9a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398776413385:android:b46706fb40bdf5ed9a3118",
+        "android_client_info": {
+          "package_name": "co.kannadajanashree.in"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGPyMOPzhXDQm356WXgjhCX-UYHo-qKRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398776413385:android:186bb1664af3214e9a3118",
+        "android_client_info": {
+          "package_name": "com.kannadjanshree.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGPyMOPzhXDQm356WXgjhCX-UYHo-qKRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

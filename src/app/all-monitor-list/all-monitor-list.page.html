@@ -1,0 +1,411 @@
+<!-- <ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="" icon="arrow-back-outline"></ion-back-button>
+
+    </ion-buttons>
+    <ion-title style="margin-left: 10%;
+    height: 100%;
+    font-size: 22px;
+    width: 80%;
+    margin-top: 10px;">All Monitor List </ion-title>
+    <ion-buttons slot="end">
+      <ion-icon name="search" style="font-size: 30px;color: white;margin-right:5px ;"></ion-icon>   
+     </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+zsfdczx
+  <ion-row class="activities" >
+ <br>
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="person ">
+              <ion-icon name="person" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage"   [style.background-color]="getBarColor(percentage)" ></span>               
+               <span [style.width.%]=" 100 - percentage"  [style.background-color]="getBarColor1(percentage)"></span>
+            </ion-row>
+            <ion-row  class="activity-title" (click)="navigateTo('details')">
+              <span  class="start">Drinkking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2" (click)="navigateTo('details')">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>
+         
+    
+        </ion-row>
+        <br>
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="medkit">
+              <ion-icon name="medkit" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage1"   [style.background-color]="getBarColor(percentage1)"></span>               
+               <span [style.width.%]=" 100 - percentage1"  [style.background-color]="getBarColor1(percentage1)"></span>
+            </ion-row>
+            <ion-row  class="activity-title">
+              <span  class="start">Drinkking Water</span><span class="end"(click)="navigateTo('details')">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2">
+              <span   class="start">Everyday</span><span class="end" (click)="navigateTo('details')">Glasses</span>
+            </ion-row>
+          </ion-col>    
+        </ion-row>
+        <br>
+        <ion-row class="activity-completed" (click)="navigateTo('details')">
+          <div (click)="navigateTo('details')"> Challenge Completed  <ion-icon name="checkmark-circle"></ion-icon></div>
+        </ion-row>
+        <br>
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="pulse">
+              <ion-icon name="pulse" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage2"   [style.background-color]="getBarColor(percentage2)"></span>               
+               <span [style.width.%]=" 100 - percentage2"  [style.background-color]="getBarColor1(percentage2)"></span>
+            </ion-row>
+            <ion-row  class="activity-title" (click)="navigateTo('details')">
+              <span  class="start">Drinkking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2" (click)="navigateTo('details')">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>
+        </ion-row>
+        <br>
+     
+
+        <ion-row class="activity-completed" (click)="navigateTo('details')">
+          <div (click)="navigateTo('details')"> Challenge Completed  <ion-icon name="checkmark-circle"></ion-icon></div>
+        </ion-row>
+
+        <br>
+        <ion-row class="activity"  >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="person ">
+              <ion-icon name="person" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage"   [style.background-color]="getBarColor(percentage)"></span>               
+               <span [style.width.%]=" 100 - percentage"  [style.background-color]="getBarColor1(percentage)"></span>
+            </ion-row>
+            <ion-row  class="activity-title" (click)="navigateTo('details')">
+              <span  class="start">Drinking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2" (click)="navigateTo('details')">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>
+         
+    
+        </ion-row>
+        <br>
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="medkit">
+              <ion-icon name="medkit" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage1"   [style.background-color]="getBarColor(percentage1)"></span>               
+               <span [style.width.%]=" 100 - percentage1"  [style.background-color]="getBarColor1(percentage1)"></span>
+            </ion-row>
+            <ion-row  class="activity-title" (click)="navigateTo('details')">
+              <span  class="start">Drinkking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2" (click)="navigateTo('details')">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>    
+        </ion-row>
+        <br>
+
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="person ">
+              <ion-icon name="person" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage"   [style.background-color]="getBarColor(percentage)"></span>               
+               <span [style.width.%]=" 100 - percentage"  [style.background-color]="getBarColor1(percentage)"></span>
+            </ion-row>
+            <ion-row  class="activity-title">
+              <span  class="start">Drinkking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>
+         
+    
+        </ion-row>
+        <br>
+
+        <ion-row class="activity-completed" >
+          <div> Challenge Completed  <ion-icon name="checkmark-circle"></ion-icon></div>
+        </ion-row>
+        <br>
+        <ion-row class="activity" >
+          <ion-col size="3" style="height: 100%;">
+            <ion-card class="medkit">
+              <ion-icon name="medkit" style="color: white;font-size: 30px;"></ion-icon>
+            </ion-card>
+          </ion-col>
+          <ion-col class="progress-details" size="9" >
+            <ion-row  class="activity-progress">
+               <span [style.width.%]="percentage1"   [style.background-color]="getBarColor(percentage1)"></span>               
+               <span [style.width.%]=" 100 - percentage1"  [style.background-color]="getBarColor1(percentage1)"></span>
+            </ion-row>
+            <ion-row  class="activity-title">
+              <span  class="start">Drinkking Water</span><span class="end">3/5</span>
+            </ion-row>
+            <ion-row class="activity-title2">
+              <span   class="start">Everyday</span><span class="end">Glasses</span>
+            </ion-row>
+          </ion-col>    
+        </ion-row>
+        <br>
+    </ion-row >
+
+
+
+
+<br><br><br>
+
+
+  <ion-footer [translucent]="true" style="height: 6%;   position: fixed; bottom: 0;"class="fixed-bottom">
+    <ion-tabs>
+      <ion-tab-bar slot="bottom">
+        <ion-tab-button tab="home" style="color: black !important;">
+          <ion-icon name="apps" class="hover-icon"></ion-icon>        
+        </ion-tab-button>
+        <ion-tab-button >
+          <ion-icon name="bar-chart" class="hover-icon"></ion-icon>        
+        </ion-tab-button>
+        <ion-tab-button  >
+          <ion-icon name="add-circle" class="hover-icon"></ion-icon>        
+        </ion-tab-button>
+        <ion-tab-button >
+          <ion-icon name="alert-circle-outline" class="hover-icon"></ion-icon>          
+        </ion-tab-button>
+        <ion-tab-button >
+          <ion-icon name="person-circle" class="hover-icon" ></ion-icon>         
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-tabs>
+  </ion-footer>
+</ion-content> -->
+
+
+
+<!-- 
+
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>All Monitor List</ion-title>
+    <ion-buttons slot="end">
+      <ion-icon name="search" class="header-icon"></ion-icon>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-grid>
+    <ion-row class="activities">
+      <ion-col size="12" class="activity" *ngFor="let activity of activities">
+        <ion-card class="activity-card">
+          <ion-row >
+            <ion-col size="3">
+              <ion-icon [name]="activity.icon" class="activity-icon"></ion-icon>
+            </ion-col>
+            <ion-col size="9">
+              <div class="progress-bar">
+                <div class="progress-bar-fill" [style.width.%]="activity.percentage"></div>
+              </div>
+              <div class="activity-details" (click)="navigateTo('details')">
+                <span class="activity-title">{{ activity.title }}</span>
+                <span class="activity-status">{{ activity.status }}</span>
+              </div>
+              <div class="activity-subtitle" (click)="navigateTo('details')">
+                <span>{{ activity.subtitle }}</span>
+              </div>
+            </ion-col>
+          </ion-row>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+
+<ion-footer [translucent]="true" class="footer">
+  <ion-tabs>
+    <ion-tab-bar slot="bottom">
+      <ion-tab-button tab="home">
+        <ion-icon name="apps"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="bar-chart"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="add-circle"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="alert-circle-outline"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="person-circle"></ion-icon>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </ion-tabs>
+</ion-footer>
+
+ -->
+
+
+
+<!-- 
+ <ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>All Monitor List</ion-title>
+    <ion-buttons slot="end">
+      <ion-icon name="search" class="header-icon"></ion-icon>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-grid>
+    <ion-row class="activities">
+      <ion-col size="12" class="activity" *ngFor="let activity of activities">
+        <ion-card class="activity-card">
+          <ion-row>
+            <ion-col size="3">
+              <ion-icon [name]="activity.icon" class="activity-icon" [ngStyle]="{'background-color': getBarColor(activity.percentage)}"></ion-icon>
+            </ion-col>
+            <ion-col size="9">
+              <div class="progress-bar">
+                <div class="progress-bar-fill" [style.width.%]="activity.percentage" [style.background-color]="getBarColor(activity.percentage)"></div>
+              </div>
+              <div class="activity-details" (click)="navigateTo('details')">
+                <span class="activity-title">{{ activity.title }}</span>
+                <span class="activity-status">{{ activity.status }}</span>
+              </div>
+              <div class="activity-subtitle" (click)="navigateTo('details')">
+                <span>{{ activity.subtitle }}</span>
+              </div>
+            </ion-col>
+          </ion-row>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+
+<ion-footer [translucent]="true" class="footer">
+  <ion-tabs>
+    <ion-tab-bar slot="bottom">
+      <ion-tab-button tab="home">
+        <ion-icon name="apps"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="bar-chart"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="add-circle"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="alert-circle-outline"></ion-icon>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="person-circle"></ion-icon>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </ion-tabs>
+</ion-footer> -->
+
+
+
+
+
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>All Monitor List</ion-title>
+  
+    <!-- <ion-buttons slot="end">
+      <ion-icon name="search" class="header-icon"  *ngIf="hideInput" (click)="hideInput=false"></ion-icon>
+        <ion-input type="text" class="search-box" placeholder="Search..." (ionInput)="filterActivities($event)" clearInput  *ngIf="!hideInput">
+        </ion-input>
+    </ion-buttons> -->
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-grid>
+    <ion-row class="activities">
+      <ion-col size="12" class="activity" *ngFor="let activity of activities1;let i=index;">
+        <ion-card class="activity-card" *ngIf="i<4" >
+          <ion-row>
+            <ion-col size="3">
+              <!-- <ion-icon [name]="activity.icon" class="activity-icon" [ngStyle]="{'background-color': getIconBackgroundColor(activity.icon)}"></ion-icon> -->
+              <img [src]="activity.photoPath" alt="" class="activity-icon">
+            </ion-col>
+            <ion-col size="9">
+              <div class="progress-bar">
+                <div class="progress-bar-fill" 
+                 [style.width.%]="getPolePercentage(activity.totalPoll,activity.visitedPoll)"
+                 [style.background-color]="getBarColor(getPolePercentage(activity.totalPoll,activity.visitedPoll))"
+                 
+                 ></div>
+              </div>
+              <div class="activity-details" (click)="navigateTo('details2',activity.logID)">
+                <span class="activity-title">{{ activity.siteName }}</span>
+                <span class="activity-status">{{ activity.visitedPoll }}/{{activity.totalPoll}}</span>
+              </div>
+              <br>
+              <div class="activity-subtitle" (click)="navigateTo('details2',activity.logID)">
+                <span>{{ activity.siteName }}</span>
+              </div>
+            </ion-col>
+          </ion-row>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+

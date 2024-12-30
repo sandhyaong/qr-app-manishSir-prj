@@ -1,0 +1,30 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>choose-language</ion-title>
+    <ion-back-button defaultHref="home" style="margin-left: -300px;"></ion-back-button>
+  </ion-toolbar>
+</ion-header>
+
+
+  <ion-content  [fullscreen]="true" [scrollEvents]="true" class="ion-padding" >
+
+ <!-- refresher content-->
+ <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+  <ion-refresher-content pullingIcon="chevron-down-circle-outline"refreshingSpinner="circles"refreshingText="Refreshing...">
+  </ion-refresher-content>
+</ion-refresher>
+<!-- refresher content-->
+
+    <div *ngFor='let language of languagelist'>
+      <ion-button shape="round" fill="clear"  (click)="updateLanguage(language)"><span>{{language.language}}</span>
+        <span ><ion-icon name="arrow-forward-outline" style="float: right;"></ion-icon></span></ion-button><br/>
+    </div>
+
+  </ion-content>
+
+
+
+
+
+
+

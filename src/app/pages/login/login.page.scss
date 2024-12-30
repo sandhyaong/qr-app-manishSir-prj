@@ -1,0 +1,193 @@
+.logo {
+    text-align: center;
+
+    img {
+        width: 160px;
+    }
+}
+
+.banner {
+    .text {
+        padding: 20px 25px;
+
+        h2 {
+            margin: 0;
+            color: var(--text-light);
+            font-size: 1.05rem;
+            padding-bottom: 7px;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--text-white);
+            font-weight: 500;
+            font-size: 1.35rem;
+        }
+    }
+}
+
+.form {
+    padding-top: 20px !important;
+
+    ion-list {
+        padding-bottom: 10px !important;
+    }
+
+    ion-item {
+        margin-bottom: 15px !important;
+    }
+}
+
+.or_continue_with {
+    h3 {
+        margin: 0;
+        color: var(--text-light);
+        font-size: .95rem;
+        padding: 25px 0;
+    }
+
+    .button.btn {
+        margin-bottom: 20px;
+        --border-color: var(--bg-secondary);
+        --border-width: 2px;
+        --border-style: solid;
+
+        span {
+            display: flex;
+            align-items: center;
+            min-width: 100%;
+
+            img {
+                width: 20px;
+                display: flex;
+                min-width: 20px;
+                margin-right: 24px;
+            }
+        }
+    }
+}
+
+
+h3 {
+    &.back-section {
+        margin: 0;
+        padding-top: 35px;
+        color: var(--text-light);
+        font-size: 0.95rem;
+        line-height: 24px;
+
+        span {
+            color: var(--text-white);
+            min-width: fit-content;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+        }
+    }
+}
+
+.password-section {
+    ion-item {
+        margin-bottom: 15px;
+
+        ion-label {
+            padding-bottom: 20px;
+        }
+
+        .input_box {
+            width: fit-content;
+            margin: 0 auto;
+            border-radius: 0;
+            padding: 0 20px;
+            box-shadow: none;
+            border-bottom: none;
+            background: none;
+
+            ion-input {
+                --padding-top: 11px !important;
+                --padding-bottom: 11px !important;
+                font-size: 1.3rem !important;
+                box-shadow: var(--inner-shadow);
+                border-bottom: var(--border-bottom);
+                background: var(--bg-secondary);
+                border-radius: 50px;
+                margin: 0 5px;
+                min-height: 55px;
+                min-width: 55px;
+                max-width: 55px;
+                max-height: 55px;
+                --placeholder-color: var(--text-white) !important;
+                --placeholder-opacity: .5;
+                color: var(--primary);
+                transition: all .5s;
+
+                &.has-value {
+                    box-shadow: var(--shadow);
+                    background: var(--gradient-color);
+                    border-bottom: none;
+                }
+            }
+        }
+    }
+}
+
+ion-footer {
+    //background: var(--bg-color);
+    background: white;
+    
+    padding: 20px 20px 35px 20px;
+
+    .button.btn {
+        padding-bottom: 20px;
+        height: 55px;
+        --background: var(--gradient-color);
+        font-size: 1.1rem;
+    }
+}
+
+.forgot {
+    color: var(--text-light);
+    text-align: right;
+    margin-bottom: 20px;
+}
+.input_box{
+    color: black;
+}
+//eula classes
+.eula-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.eula-heading {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.eula-last-updated {
+    margin-top: 10px;
+    color: #777;
+}
+
+.eula-introduction,
+.eula-section-content,
+.eula-footer {
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.eula-section-heading {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+a {
+    color: #75aa42;
+}
+
+.eula-footer {
+    margin-top: 30px;
+    font-style: italic;
+    color: #777;
+}

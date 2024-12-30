@@ -1,0 +1,20 @@
+<ion-footer [translucent]="true" >
+  
+    <ion-tab-bar slot="bottom">
+      <ion-tab-button >
+        <ion-icon name="apps" class="hover-icon" (click)="navigateTo('dashboard')"></ion-icon>        
+      </ion-tab-button>
+      <ion-tab-button >
+        <ion-icon name="cog" [ngClass]="currentPage== 'incident-list'? 'default-icon' :'hover-icon'" (click)="navigateTo('incident-list')"></ion-icon>        
+      </ion-tab-button>
+      <ion-tab-button  >
+        <ion-icon name="add-circle" [ngClass]="currentPage== 'dashboard'? 'default-icon' :'hover-icon'" (click)="openModal()"></ion-icon>        
+      </ion-tab-button>
+      <ion-tab-button >
+        <ion-icon name="alert-circle" [ngClass]="currentPage== 'alert-list'? 'default-icon' :'hover-icon'" (click)="navigateTo('alert-list')"></ion-icon>          
+      </ion-tab-button>
+      <ion-tab-button >
+        <ion-icon name="person-circle" [ngClass]="currentPage== 'profile'? 'default-icon' :'hover-icon'"  (click)="navigateTo('profile')"></ion-icon>         
+      </ion-tab-button>
+    </ion-tab-bar>
+</ion-footer>
