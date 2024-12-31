@@ -133,7 +133,7 @@ export class SignInPage implements OnInit {
       await this.platform.ready();
       if (this.network) {
         const permissionStatus = await Geolocation.checkPermissions();
-        if (permissionStatus?.location != 'granted' || true) {
+        if (permissionStatus?.location != 'granted') {
           const requestStatus = await Geolocation.requestPermissions();
           if (
             requestStatus.location != 'granted'

@@ -255,7 +255,6 @@ export class DetailsPage implements OnInit {
     this.scannedResults.timestamp
     localStorage.setItem('location_id', this.scannedResults.location_id);
     localStorage.setItem('location_name', this.scannedResults.location_name);
-
   }
   separateString(inputString: string) {
     const [location_id, location_name, latitude, longitude] = inputString.split('_');
